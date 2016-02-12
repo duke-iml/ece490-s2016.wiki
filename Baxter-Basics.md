@@ -18,3 +18,7 @@ While activated, you can grab the cuff of Baxter's wrists to re-position them an
 
 ### Shut down
 Shut Baxter down by pressing the power button once, it will then take a minute or so to shut down. Do not hold the button, very bad things may happen.
+
+###Trouble shooting
+1. Can't run baxter.sh because permission denied?  
+Make sure you typed ". baxter.sh", NOT "./baxter.sh".
