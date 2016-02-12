@@ -37,7 +37,8 @@ The motion should play back. You can also try
 where "scale" should be a number. For example, if scale=2, the motion will be played with double speed. 
 
 
-### Trouble shooting
-Coming soon...
+### Q&A
+1. What if the robot doesn't playback motions?  
+Check config.py in Motion folder. Make sure the mode is set to physical in the beginning. Restart MotionServer_physical and try again.
 
    
