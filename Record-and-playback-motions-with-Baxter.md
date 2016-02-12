@@ -18,7 +18,7 @@ Go to the common folder and start Motion Server by typing the following
 This will start a server that can receive/send motion data from/to baxter.  
 
 ### Recording a motion
-Open a new terminal and connect to baxter again. Or simply do "ctrl+shift+T" if you are using Terminator. Type the following:
+Open a new terminal and connect to baxter again. Type the following:
 
     $ cd ~/ece490-s2016/common
     $ python Testing/arm_motion_record.py commanded
