@@ -19,3 +19,31 @@ This means everything is working. However, it is very likely(>50%) that you get 
 
 On W2:
 ----------------
+1.Open a terminal, run
+
+    $ roscore
+
+This will start ros system and get it ready to receive data.
+
+2.Open a new terminal, run
+
+    $ cd ece490-s2016/common
+    $ ./Realsense_ROS_Emitter tcp://10.236.xx.xxx:3457 realsense
+
+Here the IP address should be the IP for W1. Now you should see the terminal showing a lot of "Read rate:xxxmb/s, xxx images/s". 
+
+3.Open a new terminal, run
+
+    $ rostopic list
+
+You should see /realsense/depth, /realsense/pc,/realsense/rgb. These are the topics you can use from realsense camera. For example, if you want to see the point cloud, run
+
+    $ rosrun rviz rviz
+
+This will open an application that can display data from realsense. When you first open it, you need to add pointcloud2 as shown below:
+
+![](https://github.com/duke-iml/ece490-s2016/blob/master/figure/add_pointcloud1.png)
+
+After add that, choose /realsense/pc at Topic and change Fixed Frame to "realsense". Now you should see the point cloud!
+
+![](https://github.com/duke-iml/ece490-s2016/blob/master/figure/add_pointcloud2.png)
