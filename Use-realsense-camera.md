@@ -3,7 +3,7 @@ To use realsense camera, you need two workstations: W1 running windows and W2 ru
 Note: I was able to use workstation 1,2,3 and 5 as W1. Somehow the realsense camera doesn't work on workstation 4. But you can use any one as W2.  
 
 On W1:
-
+--------------------
 1.There is a RealSenseService application on your desktop. Right click it and chose properties to check the IP setting, as shown below:
 
 ![](https://github.com/duke-iml/ece490-s2016/blob/master/figure/set_IP.png)
@@ -18,3 +18,4 @@ This means everything is working. However, it is very likely(>50%) that you get 
 
 
 On W2:
+----------------
