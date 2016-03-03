@@ -1,4 +1,5 @@
 To use realsense camera, you need two workstations: W1 running windows and W2 running Ubuntu. You need to plug the camera into USB 3.0 port(it has an extra "SS" label) on W1 and use it as a server to broadcast data, which can be received on W2. The reason for doing this is that the driver gives us a good match between RGB and depth data only works on windows.
+
 Note: I was able to use workstation 1,2,3 and 5 as W1. Somehow the realsense camera doesn't work on workstation 4. But you can use any one as W2.  
 
 On W1:
